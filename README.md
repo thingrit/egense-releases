@@ -8,7 +8,7 @@ Coding Agent（Claude Code または Codex）に作業を頼み、出てきた�
 
 ## 必要なもの
 
-- macOS（Apple Silicon・Intel のどちらでも動きます）
+- Apple Silicon の Mac（Intel の Mac では動きません）
 - `git`
 - `claude`（Claude Code）か `codex`（Codex）の少なくとも 1 つ
 - `gh`（GitHub CLI）: Pull Request をレビューするときだけ使います。`gh auth login` でログインしておきます
@@ -22,7 +22,7 @@ Claude Code のアカウントは、Settings の「Claude のアカウント」�
 ## 入れ方
 
 1. [最新のリリース](https://github.com/thingrit/egense-releases/releases/latest) から
-   `Egense_<版>_universal.dmg` をダウンロードします。
+   `Egense_<版>_aarch64.dmg` をダウンロードします。
 2. dmg を開き、`Egense.app` を「アプリケーション」フォルダへ移します。
 3. Egense を起動します。
 
